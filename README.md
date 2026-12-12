@@ -8,13 +8,13 @@
   </a>
 </p>
 
-# ♿ BarrierFree-Architect: Engelsiz Yaşam Teknolojileri Rehberi
+# ♿ ENGELSİZ UFUK: Engelsiz Yaşam Teknolojileri Rehberi
 
 ![TEKNOFEST 2025](https://img.shields.io/badge/TEKNOFEST-2025-blue.svg?style=for-the-badge)
 ![Category](https://img.shields.io/badge/Kategori-Engelsiz_Yaşam-green.svg?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Elite_Architect-gold.svg?style=for-the-badge)
 
-**BarrierFree-Architect**, engelli bireylerin sosyal hayata, eğitime ve istihdama katılımını kolaylaştıran teknolojik çözümler için tasarlanmış bir "Master Architecture" ve uygulama rehberidir. Bu repo, erişilebilirliği bir lütuf değil, bir mühendislik standardı olarak konumlandırır.
+**ENGELSİZ UFUK**, engelli bireylerin sosyal hayata, eğitime ve istihdama katılımını kolaylaştıran teknolojik çözümler için tasarlanmış bir "Master Architecture" ve uygulama rehberidir. Bu repo, erişilebilirliği bir lütuf değil, bir mühendislik standardı olarak konumlandırır.
 
 ---
 
